@@ -79,7 +79,7 @@ MachineType must be one of the following types:
 }
 
 variable "MarketplaceImageName" {
-	default = "keysight-cloud-test-appliance-26-3-0-512"
+	default = "keysight-cloud-test-appliance-26-6-26190-29"
 	description = "Identifier for image"
 	type = string
 }
@@ -156,7 +156,7 @@ variable "UserProjectTag" {
 }
 
 variable "Version" {
-	default = "26.3.0"
+	default = "26.6.0"
 	description = "Versioning of the application using the deployment"
 	type = string
 }
